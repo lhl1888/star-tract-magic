@@ -1,0 +1,62 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+# 编译产物
+build/
+out/
+
+# Gradle 缓存
+.gradle/
+
+# IDEA 配置
+.idea/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

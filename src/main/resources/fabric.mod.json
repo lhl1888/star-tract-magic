@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "star_tract_magic",
+	"version": "1.0.0",
+	"name": "star_tract_magic",
+	"description": "星轨流转，魔力蔓延。踏入星迹魔法的世界，收集魔法素材，掌握各式法术，在方块天地里书写独属于你的魔法篇章!",
+	"authors": [
+		"范墨!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/star_tract_magic/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.startractmagic.Star_tract_magic"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
